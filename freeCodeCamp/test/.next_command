@@ -50,3 +50,5 @@ __vsc_prompt_cmd_original
 pwd
 ls --color=auto
 cd ..
+__vsc_prompt_cmd_original
+ls --color=auto
