@@ -202,3 +202,6 @@ echo I finished the boilerplate!
 echo one more thing...
 echo I made this boilerplate >> README.md
 more README.md
+__vsc_prompt_cmd_original
+echo from the commandline >> README.md
+echo from the command line >> README.md
