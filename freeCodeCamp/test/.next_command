@@ -165,3 +165,4 @@ cd ..
 ls --color=auto
 fin -name images
 find -name images
+mv header.png client/assets/images/
